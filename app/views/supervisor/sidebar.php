@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="<?php echo URLROOT; ?>/assets/css/buyer.css">
+
+	<title>Document</title>
+</head>
+
+<body>
+	<div class="sidebar">
+		<ul>
+			<li>
+				<a href="<?php echo URLROOT; ?>/Supervisor/dashboard">Dashboard</a>
+			</li>
+			
+            
+			<li>
+				<a href="<?php echo URLROOT; ?>/Supervisor/Manage_fertilizer">Manage Fertilizer</a>
+			</li>
+			<li>
+				<a href="<?php echo URLROOT; ?>/Supervisor/Manage_sitehead">Manage Site Heads</a>
+			</li>
+			
+		
+			<li>
+				<a href="<?php echo URLROOT; ?>/Supervisor/ManageIssues">Manage Issues</a>
+			</li>
+			<li>
+				<a href="<?php echo URLROOT; ?>/Supervisor/Site_Visit">Site visit</a>
+			</li>
+
+			<li>
+				<a href="<?php echo URLROOT; ?>/Supervisor/Event">Event Schedule</a>
+			</li>
+			<li>
+				<a href="<?php echo URLROOT; ?>/Supervisor/feedback">Manage Feedbacks</a>
+			</li>
+		</ul>
+		<ul class="logout">
+			<li><a href="<?php echo URLROOT; ?>/logout">Log Out</a></li>
+		</ul>
+	</div>
+</body>
+
+</html>
